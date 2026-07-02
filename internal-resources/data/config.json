@@ -13,29 +13,12 @@
       "name": "fallback",
       "logoUrl": "",
       "microlessons": [
-        {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Exercise",
-          "dirName": "exercise",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Level Up",
-          "dirName": "level-up",
-          "type": "Content",
-          "videoUrl": ""
-        }
+
       ],
       "isHeaderShown": true,
       "isHeaderModuleNavShown": true,
       "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonNavShown": false,
       "isHeaderMicrolessonVideoLinkShown": true,
       "isHeaderNavSettingsShown": true,
       "isFooterCopyrightShown": true,
@@ -58,29 +41,12 @@
       "name": "seb",
       "logoUrl": "",
       "microlessons": [
-        {
-          "friendlyName": "Setup",
-          "dirName": "setup",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Exercise",
-          "dirName": "exercise",
-          "type": "Content",
-          "videoUrl": ""
-        },
-        {
-          "friendlyName": "Level Up",
-          "dirName": "level-up",
-          "type": "Content",
-          "videoUrl": ""
-        }
+
       ],
       "isHeaderShown": true,
       "isHeaderModuleNavShown": true,
       "isHeaderHomeNavShown": true,
-      "isHeaderMicrolessonNavShown": true,
+      "isHeaderMicrolessonNavShown": false,
       "isHeaderMicrolessonVideoLinkShown": true,
       "isHeaderNavSettingsShown": true,
       "isFooterCopyrightShown": true,
