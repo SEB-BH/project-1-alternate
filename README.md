@@ -70,17 +70,17 @@ In your `app.js` file, you must:
 
 2. Use `document.querySelector()` to select:
 
-* The button
-* The `h2`
-* The message paragraph
+   * The button
+   * The `h2`
+   * The message paragraph
 
 3. Add a click event listener to the button using `.addEventListener()`
 
 4. Each time the button is clicked:
 
-* Add `1` to the pearl count
-* Update the `h2`
-* Update the message when the player wins
+   * Add `1` to the pearl count
+   * Update the `h2`
+   * Update the message when the player wins
 
 5. When the player reaches `10` pearls, show this message:
 
